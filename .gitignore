@@ -3,6 +3,7 @@
 # dependencies
 /node_modules
 /.pnp
+/interfaces
 .pnp.js
 .yarn/install-state.gz
 
@@ -27,6 +28,7 @@ yarn-error.log*
 
 # local env files
 .env*.local
+.env
 
 # vercel
 .vercel
@@ -34,3 +36,5 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/src/generated/prisma
